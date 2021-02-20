@@ -11,6 +11,7 @@
 `multipart/form-data`
 ### Body Parameter
 |Parameter|Type|Description|
+|---|----|---|
 |`region`|string(`enum`)|컨설팅할 지역입니다. `강원도`, `경기도`, `전라도`, `경상도`, `충청도`, `제주도`, `서울`,`부산`|
 |`filter`|stringArray(배열)|취향 필터입니다. 리스트로 응답받으며 최소 3개 최대 6개를 갖습니다.|
 |`title`|text|컨설턴트 등록 제목|
