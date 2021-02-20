@@ -74,44 +74,44 @@
 ```json
 [
   {
-    id: {integer},
-    backgroundImage: {string},
-    title: {text},
-    region: {string(enum)},
-    introduce: {text},
-    cafe: {text},
-    restaurant: {text},
-    place: {text}',
-    createdAt: {string},
-    updatedAt: {string},
-    filterTags: [ 
+    "id": {integer},
+    "backgroundImage": {string},
+    "title": {text},
+    "region": {string(enum)},
+    "introduce": {text},
+    "cafe": {text},
+    "restaurant": {text},
+    "place": {text}',
+    "createdAt": {string},
+    "updatedAt": {string},
+    "filterTags": [ 
      {
-       consultantId: {integer},
-       tag: {string(enum)}
+       "consultantId": {integer},
+       "tag": {string(enum)}
      },
       ...
     ],
-    filterCount: {integer}
+    "filterCount": {integer}
   },
-    {
-    id: {integer},
-    backgroundImage: {string},
-    title: {text},
-    region: {string(enum)},
-    introduce: {text},
-    cafe: {text},
-    restaurant: {text},
-    place: {text}',
-    createdAt: {string},
-    updatedAt: {string},
-    filterTags: [ 
+  {
+    "id": {integer},
+    "backgroundImage": {string},
+    "title": {text},
+    "region": {string(enum)},
+    "introduce": {text},
+    "cafe": {text},
+    "restaurant": {text},
+    "place": {text}',
+    "createdAt": {string},
+    "updatedAt": {string},
+    "filterTags": [ 
      {
-       consultantId: {integer},
-       tag: {string(enum)}
+       "consultantId": {integer},
+       "tag": {string(enum)}
      },
       ...
     ],
-    filterCount: {integer}
+    "filterCount": {integer}
   },
    ...
 ]
