@@ -53,3 +53,66 @@
   filterLength: {integer}
 }
 ```
+
+
+# 컨설턴트 목록 API
+-----
+## Description
+---
+컨설턴트 목록 및 해당 글의 태그와 태그의 개수를 반환합니다. 
+- 지역 별로 필터링 할 수 있습니다.(지역별로 검색가능)
+## Request
+------
+### EndPoint
+`GET` `/consultant/v0`
+### Query Parameter
+|Parameter|Require|Description|
+|---|---|---|
+|`region`|선택사항|지역을 필터링합니다.|
+## Response
+--------
+```json
+[
+  {
+    id: {integer},
+    backgroundImage: {string},
+    title: {text},
+    region: {string(enum)},
+    introduce: {text},
+    cafe: {text},
+    restaurant: {text},
+    place: {text}',
+    createdAt: {string},
+    updatedAt: {string},
+    filterTags: [ 
+     {
+       consultantId: {integer},
+       tag: {string(enum)}
+     },
+      ...
+    ],
+    filterCount: {integer}
+  },
+    {
+    id: {integer},
+    backgroundImage: {string},
+    title: {text},
+    region: {string(enum)},
+    introduce: {text},
+    cafe: {text},
+    restaurant: {text},
+    place: {text}',
+    createdAt: {string},
+    updatedAt: {string},
+    filterTags: [ 
+     {
+       consultantId: {integer},
+       tag: {string(enum)}
+     },
+      ...
+    ],
+    filterCount: {integer}
+  },
+   ...
+]
+```
