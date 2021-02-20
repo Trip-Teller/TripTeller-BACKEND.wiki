@@ -29,11 +29,36 @@
   "password": {string},
   "gender": {string},
   "email": {string},
-  "nickname": {string}
+  "nickname": {string},
+  "createdAt": {string},
+  "updatedAt": {string},
 }
 ```
 
 
 
-# 로그인 API
+# 로그인 API `userLogin`
 -----
+## Decription
+---
+이메일과 비밀번호를 이용해 로그인합니다.
+## Request
+----
+### EndPoint
+`POST` `/auth/v0`
+### Header
+
+### Body Parameter
+|parameter|Type|Description|
+|---|---|---|
+|`email`|string(email)'|이메일|
+|`password`|string|비밀번호|
+
+## Response
+----------
+```json
+{
+  "accessToken": {string(jwt)},
+  "refreshToken": {string},
+}
+```
