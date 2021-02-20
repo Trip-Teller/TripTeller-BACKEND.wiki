@@ -10,4 +10,10 @@ Welcome to the TripTeller-BACKEND wiki!
 
 # 이미지 업로드 버킷
 ---------
-환경별 버킷
+## 개요
+모든 이미지 파일은 확장자 없이 gcp storage에 버킷에 업로드 되며 파일명은 uuid 형식으로 설정됩니다.
+
+## 환경별 버킷
+### DEV
+
+### PRODCUTION
