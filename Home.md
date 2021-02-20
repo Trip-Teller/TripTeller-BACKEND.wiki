@@ -13,7 +13,8 @@ Welcome to the TripTeller-BACKEND wiki!
 ## 개요
 모든 이미지 파일은 확장자 없이 gcp storage에 버킷에 업로드 되며 파일명은 uuid 형식으로 설정됩니다.
 
-## 환경별 버킷
+## 환경별 파일 세부 경로
 ### DEV
+`URL`: `https://storage.googleapis.com/usercontents//profile/${profileImageId}`
 
 ### PRODCUTION
