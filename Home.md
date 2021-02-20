@@ -1,5 +1,5 @@
-Welcome to the TripTeller-BACKEND wiki!
-`공지`
+
+#### `공지`
 - 현재 production으로의 배포는 이루어지지 않았습니다. 테스트는 dev에서 해주세요.
 - api에 어떠한 경우 어떤 에러가 발생하는지 작성되어있지 않습니다. 전체 api 작성후 천천히 추가할 예정입니다.
 
