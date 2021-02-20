@@ -1,8 +1,8 @@
 # 목차
 ---
-- [회원가입 API](#회원가입-api-`createuser`)
-- [로그인 API](#로그인-API-`emailLogin`)
-- [로그아웃 API](#로그아웃-API-`logout`)
+- [회원가입 API `createUser`](#-----api--createuser-)
+- [로그인 API `emailLogin`](#----api--emaillogin-)
+- [로그아웃 API `logout`](#-----api--logout-)
 
 # 회원가입 API `createUser`
 ------
