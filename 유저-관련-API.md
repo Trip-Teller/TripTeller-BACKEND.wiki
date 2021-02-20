@@ -37,7 +37,7 @@
 
 
 
-# 로그인 API `userLogin`
+# 로그인 API `emailLogin`
 -----
 ## Decription
 ---
@@ -62,3 +62,19 @@
   "refreshToken": {string},
 }
 ```
+
+
+# 로그아웃 API `logout`
+-----
+## Decription
+---
+재발급 토큰을 무효화하고 로그아웃합니다. 이미 발급된 엑세스 토큰은 유효기간이 만료되기 전까지 계속 사용할 수 있습니다.
+## Request
+----
+### EndPoint
+`DELTE` `/auth/v0`
+### Header
+
+### Body Parameter
+
+## Response
