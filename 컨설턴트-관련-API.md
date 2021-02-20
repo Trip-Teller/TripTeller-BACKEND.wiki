@@ -26,3 +26,29 @@
 |`restaurant`|text|맛집 추천|
 |`place`|text|명소 추천|
 |`backgroudImage`|file|배경 사진|
+## Response
+---
+```json
+{
+  "constultant": {
+    "id": {integer},
+    "region": {string},
+    "background": {string(uuid)},
+    "title": {text},
+    "introduce": {text},
+    "cafe": {text},
+    "restaurant": {text},
+    "place": {text},
+    "updatedAt": {string},
+    "createdAt": {string}
+  },
+  "filterList": [
+    {
+      "consultantId": {integer},
+      "tag": {string},
+    },
+   ...
+  ],
+  filterLength: {integer}
+}
+```
