@@ -25,7 +25,7 @@
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
-# 회원가입 API `createUser`
+# 회원가입 API
 ------
 ## Decription
 ---
@@ -64,7 +64,7 @@
 
 
 
-# 로그인 API `emailLogin`
+# 로그인 API
 -----
 ## Decription
 ---
@@ -91,7 +91,7 @@
 ```
 
 
-# 로그아웃 API `logout`
+# 로그아웃 API
 -----
 ## Decription
 ---
