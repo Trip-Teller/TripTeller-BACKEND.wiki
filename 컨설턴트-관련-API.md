@@ -1,2 +1,21 @@
-# 컨설턴트 등록 API
+# 컨설턴트 등록 API `createConsultant`
 ---
+## Description
+----
+회원가입한 유저가 컨설턴트로 등록합니다. 
+## Request
+---
+### EndPoint
+`POST` `/consultant/v0`
+### Header
+`multipart/form-data`
+### Body Parameter
+|Parameter|Type|Description|
+|`region`|string(`enum`)|컨설팅할 지역입니다. `강원도`, `경기도`, `전라도`, `경상도`, `충청도`, `제주도`, `서울`,`부산`|
+|`filter`|stringArray(배열)|취향 필터입니다. 리스트로 응답받으며 최소 3개 최대 6개를 갖습니다.|
+|`title`|text|컨설턴트 등록 제목|
+|`introduce`|text|컨설턴트 소개|
+|`cafe`|text|카페 추천|
+|`restaurant`|text|맛집 추천|
+|`place`|text|명소 추천|
+|`backgroudImage`|file|배경 사진|
