@@ -15,6 +15,7 @@ Welcome to the TripTeller-BACKEND wiki!
 
 ## 환경별 파일 세부 경로
 ### DEV
-`URL`: `https://storage.googleapis.com/usercontents//profile/${profileImageId}`
+`사용자 프로필 이미지 URL`: `https://storage.googleapis.com/usercontents//profile/${profileImageId}`\
+`컨설턴트 배경사진 이미지 URL`
 
 ### PRODCUTION
