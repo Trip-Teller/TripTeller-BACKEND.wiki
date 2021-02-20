@@ -1,8 +1,8 @@
 Welcome to the TripTeller-BACKEND wiki!
 # 링크
 ------
-[사용자 관련 API](https://github.com/Trip-Teller/TripTeller-BACKEND/wiki/%EC%9C%A0%EC%A0%80-%EA%B4%80%EB%A0%A8-API)
-[컨설턴트 관련 API](https://github.com/Trip-Teller/TripTeller-BACKEND/wiki/%EC%BB%A8%EC%84%A4%ED%84%B4%ED%8A%B8-%EA%B4%80%EB%A0%A8-API)
+- [사용자 관련 API](https://github.com/Trip-Teller/TripTeller-BACKEND/wiki/%EC%9C%A0%EC%A0%80-%EA%B4%80%EB%A0%A8-API)
+- [컨설턴트 관련 API](https://github.com/Trip-Teller/TripTeller-BACKEND/wiki/%EC%BB%A8%EC%84%A4%ED%84%B4%ED%8A%B8-%EA%B4%80%EB%A0%A8-API)
 
 # Base URL
 ---
