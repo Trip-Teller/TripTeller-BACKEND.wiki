@@ -3,7 +3,7 @@
 - [컨설턴트 등록 API `createConsultant`](#컨설턴트-등록-api)
 - [컨설턴트 목록 API `listConsultants`](#컨설턴트-목록-api)
 - [컨설턴트 정보 API `getConsultant`](#컨설턴트-정보-api)
-- [컨설턴트 삭제 API `deleteConsultant](#컨설턴트-삭제-api)
+- [컨설턴트 삭제 API `deleteConsultant`](#컨설턴트-삭제-api)
 # 컨설턴트 등록 API
 ---
 ## Description
