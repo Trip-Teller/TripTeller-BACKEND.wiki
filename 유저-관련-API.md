@@ -1,6 +1,6 @@
 # 목차
 ---
-- [회원가입 API `createUser`](#-----api--createuser-)
+- [회원가입 API `createUser`](#회원가입-api)
   * [Decription](#decription)
   * [Request](#request)
     + [EndPoint](#endpoint)
