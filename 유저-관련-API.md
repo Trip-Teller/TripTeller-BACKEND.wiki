@@ -1,29 +1,8 @@
 # 목차
 ---
 - [회원가입 API `createUser`](#회원가입-api)
-  * [Decription](#decription)
-  * [Request](#request)
-    + [EndPoint](#endpoint)
-    + [Header](#header)
-    + [Body Parameter](#body-parameter)
-  * [Response](#response)
-- [로그인 API `emailLogin`](#----api--emaillogin-)
-  * [Decription](#decription-1)
-  * [Request](#request-1)
-    + [EndPoint](#endpoint-1)
-    + [Header](#header-1)
-    + [Body Parameter](#body-parameter-1)
-  * [Response](#response-1)
-- [로그아웃 API `logout`](#-----api--logout-)
-  * [Decription](#decription-2)
-  * [Request](#request-2)
-    + [EndPoint](#endpoint-2)
-    + [Header](#header-2)
-    + [Body Parameter](#body-parameter-2)
-  * [Response](#response-2)
-
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
+- [로그인 API `emailLogin`](#로그인-api)
+- [로그아웃 API `logout`](#로그아웃-api)
 
 # 회원가입 API
 ------
