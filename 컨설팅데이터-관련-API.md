@@ -4,7 +4,7 @@
 - [컨설팅 데이터 목록 API `listConsultants`](#컨설팅-데이터-목록-api)
 - [컨설팅 데이터 정보 API `getConsultant`](#컨설팅-데이터-정보-api)
 - [컨설팅 데이터 삭제 API `deleteConsultant`](#컨설팅-데이터-삭제-api)
-# 컨설턴트 등록 API
+# 컨설팅 데이터 등록 API
 ---
 ## Description
 ----
@@ -45,5 +45,37 @@
   "createdAt": {string}
 }
 ```
+# 컨설팅 데이터 정보 API
+---
+## Description
+----
+유저이자 컨설턴트인 사용자는 사용자 본인이 요청한 컨설팅 데이터 정보, 요청받은 컨설팅 정보를 확인 할 수 있습니다.
+유저이자 컨설턴트가 아닌 사용자는 본인이 요청한 데이터 정보만을 확인할 수 있습니다. 그 외는 모두 권한 403 에러가 발생합니다.
+## Request
+---
+### EndPoint
+`GET` `/consultingData/v0/:consultingDataId`
+### Header
+### 권한
+`user` : 유저만이 가능합니다.
+/* 자신에게는 컨설팅 데이터 신청 불가하도록 개발 추가 예정 */
+## Response
+---
+```json
+{
+  "id": {integer},
+  "receiver": {integer},
+  "preference": {string},
+  "startDate": {string},
+  "endDate": {string},
+  "price": {string},
+  "purpose": {text},
+  "want": {text},
+  "sender": {integer},
+  "updatedAt": {string},
+  "createdAt": {string}
+}
+```
+
 
 
